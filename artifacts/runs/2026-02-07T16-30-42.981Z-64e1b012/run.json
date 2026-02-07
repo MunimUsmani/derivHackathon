@@ -1,0 +1,200 @@
+{
+  "runId": "2026-02-07T16-30-42.981Z-64e1b012",
+  "status": "complete",
+  "startedAt": "2026-02-07T16:30:42.983Z",
+  "success": true,
+  "totalDurationMs": 12304,
+  "targetUrl": "https://www.facebook.com/",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "timestamp": "2026-02-07T16:30:45.095Z",
+      "pageUrl": "https://www.facebook.com/",
+      "action": {
+        "type": "capture",
+        "selector": "PRE_NAV_CAPTURE"
+      },
+      "durationMs": 0,
+      "screenshot": "screenshots/step-001.png",
+      "visibleTexts": {
+        "headers": [],
+        "buttons": [
+          "Log in"
+        ],
+        "errors": []
+      },
+      "signals": {
+        "retries": 0,
+        "stallDetected": false,
+        "inputChurn": false
+      }
+    },
+    {
+      "stepNumber": 2,
+      "timestamp": "2026-02-07T16:30:46.872Z",
+      "pageUrl": "https://www.facebook.com/",
+      "action": {
+        "type": "goto",
+        "selector": "TARGET_URL",
+        "href": "https://www.facebook.com/"
+      },
+      "durationMs": 1,
+      "screenshot": "screenshots/step-002.png",
+      "visibleTexts": {
+        "headers": [],
+        "buttons": [
+          "Log in"
+        ],
+        "errors": []
+      },
+      "signals": {
+        "retries": 0,
+        "stallDetected": false,
+        "inputChurn": false
+      }
+    },
+    {
+      "stepNumber": 3,
+      "timestamp": "2026-02-07T16:30:51.075Z",
+      "pageUrl": "https://www.facebook.com/reg/",
+      "action": {
+        "type": "goto",
+        "selector": "LINK_SIGNUP",
+        "href": "https://www.facebook.com/reg/"
+      },
+      "durationMs": 4054,
+      "screenshot": "screenshots/step-003.png",
+      "visibleTexts": {
+        "headers": [],
+        "buttons": [
+          "Sign up",
+          "Sign up"
+        ],
+        "errors": []
+      },
+      "signals": {
+        "retries": 0,
+        "stallDetected": false,
+        "inputChurn": false
+      }
+    },
+    {
+      "stepNumber": 4,
+      "timestamp": "2026-02-07T16:30:52.299Z",
+      "pageUrl": "https://www.facebook.com/reg/",
+      "action": {
+        "type": "click",
+        "selector": "BTN_SIGNUP"
+      },
+      "durationMs": 1120,
+      "screenshot": "screenshots/step-004.png",
+      "visibleTexts": {
+        "headers": [],
+        "buttons": [
+          "Sign up",
+          "Sign up"
+        ],
+        "errors": []
+      },
+      "signals": {
+        "retries": 0,
+        "stallDetected": false,
+        "inputChurn": false
+      }
+    },
+    {
+      "stepNumber": 5,
+      "timestamp": "2026-02-07T16:30:53.855Z",
+      "pageUrl": "https://www.facebook.com/login/?privacy_mutation_token=eyJ0eXBlIjowLCJjcmVhdGlvbl90aW1lIjoxNzcwNDgxODQ2LCJjYWxsc2l0ZV9pZCI6MjY5NTQ4NDUzMDcyMDk1MX0%3D",
+      "action": {
+        "type": "goto",
+        "selector": "LINK_LOGIN",
+        "href": "https://www.facebook.com/login/?privacy_mutation_token=eyJ0eXBlIjowLCJjcmVhdGlvbl90aW1lIjoxNzcwNDgxODQ2LCJjYWxsc2l0ZV9pZCI6MjY5NTQ4NDUzMDcyMDk1MX0%3D"
+      },
+      "durationMs": 1380,
+      "screenshot": "screenshots/step-005.png",
+      "visibleTexts": {
+        "headers": [],
+        "buttons": [
+          "Log in"
+        ],
+        "errors": []
+      },
+      "signals": {
+        "retries": 0,
+        "stallDetected": false,
+        "inputChurn": false
+      }
+    },
+    {
+      "stepNumber": 6,
+      "timestamp": "2026-02-07T16:30:55.902Z",
+      "pageUrl": "https://www.facebook.com/login/device-based/regular/login/?login_attempt=1&lwv=100",
+      "action": {
+        "type": "click",
+        "selector": "BTN_LOGIN"
+      },
+      "durationMs": 1868,
+      "screenshot": "screenshots/step-006.png",
+      "visibleTexts": {
+        "headers": [],
+        "buttons": [
+          "Log in"
+        ],
+        "errors": []
+      },
+      "signals": {
+        "retries": 0,
+        "stallDetected": false,
+        "inputChurn": false
+      }
+    }
+  ],
+  "friction": {
+    "frictionScore": 64,
+    "events": [
+      {
+        "severity": "HIGH",
+        "type": "CONSOLE_ERROR",
+        "stepNumber": 0,
+        "description": "Console errors detected (1)."
+      },
+      {
+        "severity": "HIGH",
+        "type": "FAILED_REQUEST",
+        "stepNumber": 0,
+        "description": "Failed requests detected (3)."
+      }
+    ],
+    "topBottleneckStep": "Step 3: goto LINK_SIGNUP"
+  },
+  "mode": "dynamic-capture",
+  "endedAt": "2026-02-07T16:30:55.906Z",
+  "telemetry": {
+    "consoleErrors": [
+      {
+        "ts": "2026-02-07T16:30:48.137Z",
+        "text": "Permissions policy violation: unload is not allowed in this document."
+      }
+    ],
+    "failedRequests": [
+      {
+        "ts": "2026-02-07T16:30:45.369Z",
+        "url": "https://www.facebook.com/ajax/bz?__a=1&__ccg=EXCELLENT&__dyn=7xe6E5aQ1PyUbFp41twpUnwgU6C7UW1DxW0SU1nEhw2nVE4W0qa0FE2awt81s8hwnU1e42C1Fwc60D830wbu0RE2Jw8Xwn80Caaw8m0zE2ZwrU1w86O1FwgU2Dw8S1Tw4-w&__hs=20491.BP%3ADEFAULT.2.0...0&__hsi=7604161614266583900&__req=4&__rev=1033099926&__s=a1rlfp%3Ax0seap%3Ah8ej63&__spin_b=trunk&__spin_r=1033099926&__spin_t=1770481843&__user=0&dpr=1&jazoest=22352&lsd=AdTYPaB5TvWRLAtVwnUpjXMP2Bo",
+        "failure": "net::ERR_ABORTED"
+      },
+      {
+        "ts": "2026-02-07T16:30:45.369Z",
+        "url": "https://www.facebook.com/shared/user_preferences/",
+        "failure": "net::ERR_ABORTED"
+      },
+      {
+        "ts": "2026-02-07T16:30:54.719Z",
+        "url": "https://www.facebook.com/ajax/bz?__a=1&__aaid=0&__ccg=EXCELLENT&__dyn=7xe6E5aQ1PyUbFp41twpUnwgU29zE6u7E3rw5ux609vCwjE1EE2Cw8G1Qw5Mx61vw5zwqo1nE1u83mwaS0zK1sw2oEG0xo2ewbS1Lw7Jw5lw8S0rq&__hs=20491.BP%3ADEFAULT.2.0...0&__hsi=7604161653564400661&__req=3&__rev=1033099926&__s=a1rlfp%3Ax0seap%3Aqh85kc&__spin_b=trunk&__spin_r=1033099926&__spin_t=1770481852&__user=0&dpr=1&jazoest=22324&lsd=AdTYPaB5TvWRLAtVwnUpjXMPHK4",
+        "failure": "net::ERR_ABORTED"
+      }
+    ],
+    "slowRequests": []
+  },
+  "topBottleneckStep": "Step 3: goto LINK_SIGNUP"
+}

@@ -1,0 +1,65 @@
+{
+  "runSummary": {
+    "success": true,
+    "totalDurationMs": 12304,
+    "frictionScore": 64,
+    "topBottleneckStep": "Step 3: goto LINK_SIGNUP"
+  },
+  "topIssues": [
+    {
+      "title": "High Friction in Signup Navigation",
+      "severity": "HIGH",
+      "evidence": {
+        "stepNumber": 3,
+        "whatHappened": "User experienced a delay while navigating to the signup page.",
+        "signals": [],
+        "timeLostEstimateMs": 4054
+      },
+      "rootCauseHypothesis": "The signup link may not be prominently displayed or may have loading issues.",
+      "recommendedFix": "Ensure the 'Sign up' button is more prominent and consider adding loading feedback when navigating.",
+      "expectedImpact": "Reduced navigation time and improved user experience leading to higher signup conversion."
+    },
+    {
+      "title": "Console Errors Detected",
+      "severity": "HIGH",
+      "evidence": {
+        "stepNumber": 1,
+        "whatHappened": "Console errors were detected during the initial steps.",
+        "signals": [],
+        "timeLostEstimateMs": 0
+      },
+      "rootCauseHypothesis": "JavaScript errors may be affecting the functionality of the signup flow.",
+      "recommendedFix": "Investigate and resolve console errors to ensure smooth functionality.",
+      "expectedImpact": "Improved reliability of the signup flow, leading to increased user trust and conversion."
+    },
+    {
+      "title": "Failed Requests During Signup",
+      "severity": "HIGH",
+      "evidence": {
+        "stepNumber": 1,
+        "whatHappened": "Multiple failed requests were logged during the signup process.",
+        "signals": [],
+        "timeLostEstimateMs": 0
+      },
+      "rootCauseHypothesis": "Backend issues may be causing failures in the signup process.",
+      "recommendedFix": "Monitor and resolve backend issues to ensure all requests are successful.",
+      "expectedImpact": "Increased success rates in the signup process, leading to higher overall conversions."
+    }
+  ],
+  "quickWins": [
+    "Add loading indicators for the 'Sign up' button.",
+    "Highlight the 'Sign up' button more prominently."
+  ],
+  "longerTermImprovements": [
+    "Conduct a thorough audit of console errors and failed requests.",
+    "Implement A/B testing for different signup button placements."
+  ],
+  "copyForStakeholders": {
+    "oneParagraphSummary": "The signup flow test revealed significant friction points, particularly in navigation to the signup page and backend reliability issues. Addressing these high-severity issues can enhance user experience and improve conversion rates.",
+    "bulletExecutiveUpdate": [
+      "Total duration of the signup flow was 12.3 seconds.",
+      "Friction score of 64 indicates moderate to high friction.",
+      "Top bottleneck identified in Step 3 during navigation to the signup page."
+    ]
+  }
+}

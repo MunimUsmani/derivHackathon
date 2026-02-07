@@ -1,0 +1,334 @@
+{
+  "runId": "2026-02-07T16-18-22.183Z-e9a15486",
+  "status": "complete",
+  "startedAt": "2026-02-07T16:18:22.185Z",
+  "success": true,
+  "totalDurationMs": 20055,
+  "targetUrl": "https://developer.connectdevs.com/register",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "timestamp": "2026-02-07T16:18:28.891Z",
+      "pageUrl": "https://developer.connectdevs.com/register",
+      "action": {
+        "type": "capture",
+        "selector": "PRE_NAV_CAPTURE"
+      },
+      "durationMs": 1,
+      "screenshot": "screenshots/step-001.png",
+      "visibleTexts": {
+        "headers": [],
+        "buttons": [],
+        "errors": []
+      },
+      "signals": {
+        "retries": 0,
+        "stallDetected": false,
+        "inputChurn": false
+      }
+    },
+    {
+      "stepNumber": 2,
+      "timestamp": "2026-02-07T16:18:35.564Z",
+      "pageUrl": "https://developer.connectdevs.com/register",
+      "action": {
+        "type": "goto",
+        "selector": "TARGET_URL",
+        "href": "https://developer.connectdevs.com/register"
+      },
+      "durationMs": 0,
+      "screenshot": "screenshots/step-002.png",
+      "visibleTexts": {
+        "headers": [],
+        "buttons": [
+          "Continue with Email",
+          "Continue with Google"
+        ],
+        "errors": []
+      },
+      "signals": {
+        "retries": 0,
+        "stallDetected": false,
+        "inputChurn": false
+      }
+    },
+    {
+      "stepNumber": 3,
+      "timestamp": "2026-02-07T16:18:38.831Z",
+      "pageUrl": "https://developer.connectdevs.com/login",
+      "action": {
+        "type": "goto",
+        "selector": "LINK_LOGIN",
+        "href": "https://developer.connectdevs.com/login"
+      },
+      "durationMs": 3106,
+      "screenshot": "screenshots/step-003.png",
+      "visibleTexts": {
+        "headers": [],
+        "buttons": [
+          "Continue with Google",
+          "Sign In"
+        ],
+        "errors": []
+      },
+      "signals": {
+        "retries": 0,
+        "stallDetected": false,
+        "inputChurn": false
+      }
+    },
+    {
+      "stepNumber": 4,
+      "timestamp": "2026-02-07T16:18:40.040Z",
+      "pageUrl": "https://developer.connectdevs.com/login",
+      "action": {
+        "type": "click",
+        "selector": "BTN_LOGIN"
+      },
+      "durationMs": 1070,
+      "screenshot": "screenshots/step-004.png",
+      "visibleTexts": {
+        "headers": [],
+        "buttons": [
+          "Continue with Google",
+          "Sign In"
+        ],
+        "errors": []
+      },
+      "signals": {
+        "retries": 0,
+        "stallDetected": false,
+        "inputChurn": false
+      }
+    },
+    {
+      "stepNumber": 5,
+      "timestamp": "2026-02-07T16:18:41.428Z",
+      "pageUrl": "https://developer.connectdevs.com/login",
+      "action": {
+        "type": "click",
+        "selector": "BTN_NEXT_DYNAMIC"
+      },
+      "durationMs": 1240,
+      "screenshot": "screenshots/step-005.png",
+      "visibleTexts": {
+        "headers": [],
+        "buttons": [
+          "Continue with Google",
+          "Sign In"
+        ],
+        "errors": []
+      },
+      "signals": {
+        "retries": 0,
+        "stallDetected": false,
+        "inputChurn": false
+      }
+    },
+    {
+      "stepNumber": 6,
+      "timestamp": "2026-02-07T16:18:42.803Z",
+      "pageUrl": "https://developer.connectdevs.com/login",
+      "action": {
+        "type": "click",
+        "selector": "BTN_NEXT_DYNAMIC"
+      },
+      "durationMs": 1244,
+      "screenshot": "screenshots/step-006.png",
+      "visibleTexts": {
+        "headers": [],
+        "buttons": [
+          "Continue with Google",
+          "Sign In"
+        ],
+        "errors": []
+      },
+      "signals": {
+        "retries": 0,
+        "stallDetected": false,
+        "inputChurn": false
+      }
+    }
+  ],
+  "friction": {
+    "frictionScore": 64,
+    "events": [
+      {
+        "severity": "HIGH",
+        "type": "CONSOLE_ERROR",
+        "stepNumber": 0,
+        "description": "Console errors detected (7)."
+      },
+      {
+        "severity": "HIGH",
+        "type": "FAILED_REQUEST",
+        "stepNumber": 0,
+        "description": "Failed requests detected (25)."
+      }
+    ],
+    "topBottleneckStep": "Step 3: goto LINK_LOGIN"
+  },
+  "mode": "dynamic-capture",
+  "endedAt": "2026-02-07T16:18:42.804Z",
+  "telemetry": {
+    "consoleErrors": [
+      {
+        "ts": "2026-02-07T16:18:25.349Z",
+        "text": "Failed to load resource: the server responded with a status of 400 ()"
+      },
+      {
+        "ts": "2026-02-07T16:18:29.025Z",
+        "text": "Access to fetch at 'https://wvbknd.leadsy.ai/v1/website-visitors/test' from origin 'https://developer.connectdevs.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors' to fetch the resource with CORS disabled."
+      },
+      {
+        "ts": "2026-02-07T16:18:29.025Z",
+        "text": "Failed to load resource: net::ERR_FAILED"
+      },
+      {
+        "ts": "2026-02-07T16:18:29.025Z",
+        "text": "> error: TypeError: Failed to fetch\n    at e (https://r2.leadsy.ai/tag.js:1:173)\n    at https://r2.leadsy.ai/tag.js:1:638\n    at https://r2.leadsy.ai/tag.js:1:922"
+      },
+      {
+        "ts": "2026-02-07T16:18:36.385Z",
+        "text": "Access to fetch at 'https://wvbknd.leadsy.ai/v1/website-visitors/test' from origin 'https://developer.connectdevs.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors' to fetch the resource with CORS disabled."
+      },
+      {
+        "ts": "2026-02-07T16:18:36.385Z",
+        "text": "Failed to load resource: net::ERR_FAILED"
+      },
+      {
+        "ts": "2026-02-07T16:18:36.385Z",
+        "text": "> error: TypeError: Failed to fetch\n    at e (https://r2.leadsy.ai/tag.js:1:173)\n    at https://r2.leadsy.ai/tag.js:1:638\n    at https://r2.leadsy.ai/tag.js:1:922"
+      }
+    ],
+    "failedRequests": [
+      {
+        "ts": "2026-02-07T16:18:25.622Z",
+        "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-4GE7WNE6ET&gtm=45je6250h2v9222190329za200zd9222190329&_p=1770481104589&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dYzg1YT&cid=97304035.1770481105&ul=en-us&sr=1100x720&uaa=x64&uab=64&uafvl=HeadlessChrome%3B131.0.6778.33%7CChromium%3B131.0.6778.33%7CNot_A%2520Brand%3B24.0.0.0&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&are=1&frm=0&pscdl=noapi&_s=1&tag_exp=103116026~103200004~104527907~104528500~104684208~104684211~115938466~115938469~116185181~116185182~116988316~117231354&sid=1770481105&sct=1&seg=0&dl=https%3A%2F%2Fdeveloper.connectdevs.com%2Fregister&dt=ConnectDevs&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=2533",
+        "failure": "net::ERR_ABORTED"
+      },
+      {
+        "ts": "2026-02-07T16:18:28.910Z",
+        "url": "https://a.remarketstats.com/px/smart/?c=24d1add2443e239&type=img&partner_id=Rn09b1Gb9zNjjLap&partner_rid=0209136b-0d1c-45c8-a568-a225e834b358",
+        "failure": "net::ERR_ABORTED"
+      },
+      {
+        "ts": "2026-02-07T16:18:28.910Z",
+        "url": "https://match.prod.bidr.io/cookie-sync/fivebyfive",
+        "failure": "net::ERR_ABORTED"
+      },
+      {
+        "ts": "2026-02-07T16:18:28.911Z",
+        "url": "https://a.usbrowserspeed.com/lds?aid=123103c7&pid=Rn09b1Gb9zNjjLap&external_id=&rid=0209136b-0d1c-45c8-a568-a225e834b358&v=js-0.1.0&rurl=https%3A%2F%2Fdeveloper.connectdevs.com%2Fregister&ref=",
+        "failure": "net::ERR_ABORTED"
+      },
+      {
+        "ts": "2026-02-07T16:18:28.913Z",
+        "url": "https://developer.connectdevs.com/locales/en/home.json",
+        "failure": "net::ERR_ABORTED"
+      },
+      {
+        "ts": "2026-02-07T16:18:28.914Z",
+        "url": "https://developer.connectdevs.com/locales/en/setPassword.json",
+        "failure": "net::ERR_ABORTED"
+      },
+      {
+        "ts": "2026-02-07T16:18:28.914Z",
+        "url": "https://developer.connectdevs.com/assets/AuthLayout-BzAyS55X.js",
+        "failure": "net::ERR_ABORTED"
+      },
+      {
+        "ts": "2026-02-07T16:18:28.917Z",
+        "url": "https://developer.connectdevs.com/assets/CandidateSignUp-CTWggHkn.js",
+        "failure": "net::ERR_ABORTED"
+      },
+      {
+        "ts": "2026-02-07T16:18:28.917Z",
+        "url": "https://developer.connectdevs.com/assets/GoogleAuthButton-nvMpLIHJ.js",
+        "failure": "net::ERR_ABORTED"
+      },
+      {
+        "ts": "2026-02-07T16:18:28.917Z",
+        "url": "https://developer.connectdevs.com/locales/en/candidateOnboarding.json",
+        "failure": "net::ERR_ABORTED"
+      },
+      {
+        "ts": "2026-02-07T16:18:28.917Z",
+        "url": "https://developer.connectdevs.com/locales/en/login.json",
+        "failure": "net::ERR_ABORTED"
+      },
+      {
+        "ts": "2026-02-07T16:18:28.917Z",
+        "url": "https://developer.connectdevs.com/locales/en/legal.json",
+        "failure": "net::ERR_ABORTED"
+      },
+      {
+        "ts": "2026-02-07T16:18:28.917Z",
+        "url": "https://developer.connectdevs.com/locales/en/clientOnboarding.json",
+        "failure": "net::ERR_ABORTED"
+      },
+      {
+        "ts": "2026-02-07T16:18:28.917Z",
+        "url": "https://developer.connectdevs.com/locales/en/contact.json",
+        "failure": "net::ERR_ABORTED"
+      },
+      {
+        "ts": "2026-02-07T16:18:28.917Z",
+        "url": "https://developer.connectdevs.com/assets/SuccessState-BCozDdsW.js",
+        "failure": "net::ERR_ABORTED"
+      },
+      {
+        "ts": "2026-02-07T16:18:28.917Z",
+        "url": "https://developer.connectdevs.com/cdn-cgi/rum?",
+        "failure": "net::ERR_ABORTED"
+      },
+      {
+        "ts": "2026-02-07T16:18:28.917Z",
+        "url": "https://i.clarity.ms/collect",
+        "failure": "net::ERR_ABORTED"
+      },
+      {
+        "ts": "2026-02-07T16:18:28.917Z",
+        "url": "https://developer.connectdevs.com/locales/en/about.json",
+        "failure": "net::ERR_ABORTED"
+      },
+      {
+        "ts": "2026-02-07T16:18:28.917Z",
+        "url": "https://c.clarity.ms/c.gif",
+        "failure": "net::ERR_ABORTED"
+      },
+      {
+        "ts": "2026-02-07T16:18:29.025Z",
+        "url": "https://wvbknd.leadsy.ai/v1/website-visitors/test",
+        "failure": "net::ERR_FAILED"
+      },
+      {
+        "ts": "2026-02-07T16:18:29.176Z",
+        "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-4GE7WNE6ET&gtm=45je6250h2v9222190329z89218416948za200zd9222190329&_p=1770481108920&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dYzg1YT&cid=97304035.1770481105&ul=en-us&sr=1100x720&uaa=x64&uab=64&uafvl=HeadlessChrome%3B131.0.6778.33%7CChromium%3B131.0.6778.33%7CNot_A%2520Brand%3B24.0.0.0&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&are=1&frm=0&pscdl=noapi&_eu=AAAAAAQ&_s=1&tag_exp=103116026~103200004~104527906~104528501~104684208~104684211~115938465~115938469~116185181~116185182~116988316&sid=1770481105&sct=1&seg=1&dl=https%3A%2F%2Fdeveloper.connectdevs.com%2Fregister&dt=ConnectDevs&en=page_view&tfd=129",
+        "failure": "net::ERR_ABORTED"
+      },
+      {
+        "ts": "2026-02-07T16:18:34.179Z",
+        "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-4GE7WNE6ET&gtm=45je6250h2v9222190329za200zd9222190329&_p=1770481108920&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dYzg1YT&cid=97304035.1770481105&ul=en-us&sr=1100x720&uaa=x64&uab=64&uafvl=HeadlessChrome%3B131.0.6778.33%7CChromium%3B131.0.6778.33%7CNot_A%2520Brand%3B24.0.0.0&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&are=1&frm=0&pscdl=noapi&_eu=AEAAAAQ&_s=2&tag_exp=103116026~103200004~104527906~104528501~104684208~104684211~115938465~115938469~116185181~116185182~116988316&sid=1770481105&sct=1&seg=1&dl=https%3A%2F%2Fdeveloper.connectdevs.com%2Fregister&dt=ConnectDevs&en=scroll&epn.percent_scrolled=90&_et=18&tfd=5131",
+        "failure": "net::ERR_ABORTED"
+      },
+      {
+        "ts": "2026-02-07T16:18:36.385Z",
+        "url": "https://wvbknd.leadsy.ai/v1/website-visitors/test",
+        "failure": "net::ERR_FAILED"
+      },
+      {
+        "ts": "2026-02-07T16:18:36.544Z",
+        "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-4GE7WNE6ET&gtm=45je6250h2v9222190329z89218416948za200zd9222190329&_p=1770481116328&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dYzg1YT&cid=97304035.1770481105&ul=en-us&sr=1100x720&uaa=x64&uab=64&uafvl=HeadlessChrome%3B131.0.6778.33%7CChromium%3B131.0.6778.33%7CNot_A%2520Brand%3B24.0.0.0&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&are=1&frm=0&pscdl=noapi&_eu=AAAAAAQ&_s=1&tag_exp=103116026~103200004~104527907~104528500~104684208~104684211~115938465~115938468~116185181~116185182~116988316&sid=1770481105&sct=1&seg=1&dl=https%3A%2F%2Fdeveloper.connectdevs.com%2Flogin&dt=ConnectDevs&en=page_view&tfd=801",
+        "failure": "net::ERR_ABORTED"
+      },
+      {
+        "ts": "2026-02-07T16:18:41.571Z",
+        "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-4GE7WNE6ET&gtm=45je6250h2v9222190329za200zd9222190329&_p=1770481116328&gcd=13l3l3l3l1l1&npa=0&dma=0&gdid=dYzg1YT&cid=97304035.1770481105&ul=en-us&sr=1100x720&uaa=x64&uab=64&uafvl=HeadlessChrome%3B131.0.6778.33%7CChromium%3B131.0.6778.33%7CNot_A%2520Brand%3B24.0.0.0&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&are=1&frm=0&pscdl=noapi&_eu=AEAAAAQ&_s=2&tag_exp=103116026~103200004~104527907~104528500~104684208~104684211~115938465~115938468~116185181~116185182~116988316&sid=1770481105&sct=1&seg=1&dl=https%3A%2F%2Fdeveloper.connectdevs.com%2Flogin&dt=ConnectDevs&en=scroll&epn.percent_scrolled=90&_et=18&tfd=5801",
+        "failure": "net::ERR_ABORTED"
+      }
+    ],
+    "slowRequests": []
+  },
+  "topBottleneckStep": "Step 3: goto LINK_LOGIN"
+}

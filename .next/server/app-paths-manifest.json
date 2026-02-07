@@ -1,0 +1,14 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/baseline/route": "app/api/baseline/route.js",
+  "/api/compare/route": "app/api/compare/route.js",
+  "/api/runs/[runId]/asset/route": "app/api/runs/[runId]/asset/route.js",
+  "/api/run/route": "app/api/run/route.js",
+  "/api/runs/[runId]/route": "app/api/runs/[runId]/route.js",
+  "/api/runs/[runId]/report/route": "app/api/runs/[runId]/report/route.js",
+  "/api/runs/route": "app/api/runs/route.js",
+  "/page": "app/page.js",
+  "/mock-signup/page": "app/mock-signup/page.js",
+  "/runs/[runId]/page": "app/runs/[runId]/page.js",
+  "/api/runs/[runId]/download/route": "app/api/runs/[runId]/download/route.js"
+}
